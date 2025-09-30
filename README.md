@@ -1,2 +1,2 @@
 # PowerBI-CoffeeQuality
-Coffee Quality Analysis by Power BI. The primary goal of this project is to leverage the rich dataset provided by CQI to understand the factors that contribute to coffee quality, specifically aim to check which sensory attributes determines coffee quality
+Coffee Quality Analysis by Power BI. The primary goal of this project is to leverage the rich dataset provided by CQI to understand the factors that contribute to coffee quality, specifically aim to check which sensory attributes determines coffee quality, correlation between processing methods, origin regions and quality scores, also involved in defect analysis to improve coffee quality.
